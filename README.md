@@ -1,6 +1,6 @@
-<p align="center">
+<!-- <p align="center">
   <img src="./pavangitprof.png" alt="Pavankumar Yadav" width="100%">
-</p>
+</p> -->
 
 # PavanKumar Yadav
 
