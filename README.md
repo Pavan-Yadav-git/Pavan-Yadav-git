@@ -48,6 +48,12 @@ I am passionate about advancing AI capabilities through research, engineering ex
 
 ## Demo link
 The demo is hosted on a free cloud service and may occasionally be inactive/sleeping due to cloud hosting limitations or platform
+### 🔗 Live Demo – MeritSieve AI
+
+Explore **MeritSieve AI**, an AI-powered resume screening platform that extracts candidate information, evaluates skills, and ranks resumes based on job requirements.
+
+[View Live Demo](https://pavankrryadav-meritsieve.static.hf.space/)
+
 ### SQL Database Analytics
 - [Hugging Face Demo](https://huggingface.co/spaces/Pavanyadav-111/sql-online-book-analytics)
 - [Render Demo](https://online-books-analytics-sql.onrender.com/)
