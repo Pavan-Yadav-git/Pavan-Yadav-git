@@ -62,7 +62,7 @@ github: https://github.com/Pavan-Yadav-git/MeritSieve-AI
 
 ### Computer Vision – Pothole Detection
 - [Hugging Face Demo](https://huggingface.co/spaces/Pavanyadav-111/pothole-detection-system)
-- [Streamlit Demo](https://pothole-detection-system-ww8cfvptdmjz4sepvmcuwy.streamlit.app/)
+<!-- - [Streamlit Demo](https://pothole-detection-system-ww8cfvptdmjz4sepvmcuwy.streamlit.app/) -->
 - [GitHub Repository](https://github.com/Pavan-Yadav-git/pothole-detection-system)
 
 ### Agentic AI Chatbot
