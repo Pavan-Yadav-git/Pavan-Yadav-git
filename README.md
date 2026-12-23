@@ -54,7 +54,7 @@ Explore **MeritSieve AI**, an AI-powered resume screening platform that extracts
 
 [View Live Demo](https://pavankrryadav-meritsieve.static.hf.space/)
 
-### github: https://github.com/Pavan-Yadav-git/MeritSieve-AI
+github: https://github.com/Pavan-Yadav-git/MeritSieve-AI
 
 ### SQL Database Analytics
 - [Hugging Face Demo](https://huggingface.co/spaces/Pavanyadav-111/sql-online-book-analytics)
