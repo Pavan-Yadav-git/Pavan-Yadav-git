@@ -53,7 +53,9 @@ The demo is hosted on a free cloud service and may occasionally be inactive/slee
 Explore **MeritSieve AI**, an AI-powered resume screening platform that extracts candidate information, evaluates skills, and ranks resumes based on job requirements.
 
 [View Live Demo](https://pavankrryadav-meritsieve.static.hf.space/)
-github: https://github.com/Pavan-Yadav-git/MeritSieve-AI
+
+### github: https://github.com/Pavan-Yadav-git/MeritSieve-AI
+
 ### SQL Database Analytics
 - [Hugging Face Demo](https://huggingface.co/spaces/Pavanyadav-111/sql-online-book-analytics)
 - [Render Demo](https://online-books-analytics-sql.onrender.com/)
