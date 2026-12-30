@@ -47,8 +47,8 @@ I am passionate about advancing AI capabilities through research, engineering ex
 * Portfolio: https://pavanyadav-portfolio1.vercel.app/
 
 ## Demo link
-<div align="center">
-  <strong>⚠️ Note:</strong> The demo is hosted on a free cloud service and may occasionally be inactive or sleeping due to cloud hosting limitations.
+<div align="center" style="background-color: #fff3cd; padding: 12px; border-radius: 8px; color: #856404;">
+  <strong> Note:</strong> The demo is hosted on a free cloud service and may occasionally be inactive or sleeping due to cloud hosting limitations.
 </div>
 ### 🔗 Live Demo – MeritSieve AI
 
