@@ -47,7 +47,9 @@ I am passionate about advancing AI capabilities through research, engineering ex
 * Portfolio: https://pavanyadav-portfolio1.vercel.app/
 
 ## Demo link
-The demo is hosted on a free cloud service and may occasionally be inactive/sleeping due to cloud hosting limitations or platform
+<div align="center">
+  <strong>⚠️ Note:</strong> The demo is hosted on a free cloud service and may occasionally be inactive or sleeping due to cloud hosting limitations.
+</div>
 ### 🔗 Live Demo – MeritSieve AI
 
 Explore **MeritSieve AI**, an AI-powered resume screening platform that extracts candidate information, evaluates skills, and ranks resumes based on job requirements.
